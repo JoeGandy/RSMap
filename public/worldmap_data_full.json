@@ -5561,6 +5561,16 @@
       "spriteId": -1
     },
     {
+      "name": "The\u003cbr\u003eGraveyard",
+      "worldX": 2780,
+      "worldY": 4015,
+      "plane": 0,
+      "textColor": 16777215,
+      "textScale": 0,
+      "category": 1129,
+      "spriteId": -1
+    },
+    {
       "name": "Lower level",
       "worldX": 1743,
       "worldY": 5375,
@@ -10514,6 +10524,16 @@
       "name": "Grimstone\u003cbr\u003eDungeon",
       "worldX": 2890,
       "worldY": 10467,
+      "plane": 0,
+      "textColor": 16777215,
+      "textScale": 0,
+      "category": 1129,
+      "spriteId": -1
+    },
+    {
+      "name": "Prison of\u003cbr\u003eRæun",
+      "worldX": 2720,
+      "worldY": 10532,
       "plane": 0,
       "textColor": 16777215,
       "textScale": 0,
@@ -16400,6 +16420,14 @@
       "textScale": 0
     },
     {
+      "id": 580,
+      "name": "Prison of\u003cbr\u003eRæun",
+      "category": 1129,
+      "spriteId": -1,
+      "textColor": 16777215,
+      "textScale": 0
+    },
+    {
       "id": 601,
       "name": "Kalphite\u003cbr\u003eCave",
       "category": 1129,
@@ -19937,6 +19965,11 @@
       "y": 3420,
       "z": 0
     },
+    "2719,10480,0": {
+      "x": 2802,
+      "y": 3996,
+      "z": 0
+    },
     "3150,3347,0": {
       "x": 3158,
       "y": 9714,
@@ -20210,6 +20243,11 @@
     "3019,9739,0": {
       "x": 3019,
       "y": 3339,
+      "z": 0
+    },
+    "2802,3996,0": {
+      "x": 2719,
+      "y": 10480,
       "z": 0
     },
     "2509,10246,0": {
@@ -21790,15 +21828,6 @@
       "source": "object"
     },
     {
-      "name": "Icon 1537",
-      "worldX": 3097,
-      "worldY": 3025,
-      "plane": 0,
-      "spriteId": 1537,
-      "membersOnly": false,
-      "source": "object"
-    },
-    {
       "name": "Icon 1679",
       "worldX": 3108,
       "worldY": 3028,
@@ -22151,8 +22180,8 @@
     },
     {
       "name": "Icon 1454",
-      "worldX": 3097,
-      "worldY": 3266,
+      "worldX": 3099,
+      "worldY": 3267,
       "plane": 0,
       "spriteId": 1454,
       "membersOnly": false,
@@ -24409,15 +24438,6 @@
       "source": "object"
     },
     {
-      "name": "Icon 1673",
-      "worldX": 3186,
-      "worldY": 3423,
-      "plane": 0,
-      "spriteId": 1673,
-      "membersOnly": false,
-      "source": "object"
-    },
-    {
       "name": "Icon 1454",
       "worldX": 3150,
       "worldY": 3411,
@@ -24562,11 +24582,38 @@
       "source": "object"
     },
     {
+      "name": "Icon 1681",
+      "worldX": 3152,
+      "worldY": 3514,
+      "plane": 0,
+      "spriteId": 1681,
+      "membersOnly": false,
+      "source": "object"
+    },
+    {
       "name": "Icon 1693",
       "worldX": 3170,
       "worldY": 3461,
       "plane": 0,
       "spriteId": 1693,
+      "membersOnly": false,
+      "source": "object"
+    },
+    {
+      "name": "Icon 2214",
+      "worldX": 3155,
+      "worldY": 3511,
+      "plane": 0,
+      "spriteId": 2214,
+      "membersOnly": false,
+      "source": "object"
+    },
+    {
+      "name": "Icon 2960",
+      "worldX": 3157,
+      "worldY": 3469,
+      "plane": 0,
+      "spriteId": 2960,
       "membersOnly": false,
       "source": "object"
     },
@@ -25876,42 +25923,6 @@
       "source": "object"
     },
     {
-      "name": "Icon 1538",
-      "worldX": 3240,
-      "worldY": 3199,
-      "plane": 0,
-      "spriteId": 1538,
-      "membersOnly": false,
-      "source": "object"
-    },
-    {
-      "name": "Icon 1670",
-      "worldX": 3223,
-      "worldY": 3148,
-      "plane": 0,
-      "spriteId": 1670,
-      "membersOnly": false,
-      "source": "object"
-    },
-    {
-      "name": "Icon 1671",
-      "worldX": 3244,
-      "worldY": 3157,
-      "plane": 0,
-      "spriteId": 1671,
-      "membersOnly": false,
-      "source": "object"
-    },
-    {
-      "name": "Icon 1675",
-      "worldX": 3234,
-      "worldY": 3195,
-      "plane": 0,
-      "spriteId": 1675,
-      "membersOnly": false,
-      "source": "object"
-    },
-    {
       "name": "Icon 2216",
       "worldX": 3238,
       "worldY": 3192,
@@ -25957,15 +25968,6 @@
       "source": "object"
     },
     {
-      "name": "Icon 1696",
-      "worldX": 3228,
-      "worldY": 3237,
-      "plane": 0,
-      "spriteId": 1696,
-      "membersOnly": false,
-      "source": "object"
-    },
-    {
       "name": "Icon 1448",
       "worldX": 3212,
       "worldY": 3246,
@@ -25975,8 +25977,17 @@
       "source": "object"
     },
     {
+      "name": "Icon 1449",
+      "worldX": 3226,
+      "worldY": 3254,
+      "plane": 0,
+      "spriteId": 1449,
+      "membersOnly": false,
+      "source": "object"
+    },
+    {
       "name": "Icon 1451",
-      "worldX": 3233,
+      "worldX": 3232,
       "worldY": 3203,
       "plane": 0,
       "spriteId": 1451,
@@ -25985,7 +25996,7 @@
     },
     {
       "name": "Icon 1453",
-      "worldX": 3210,
+      "worldX": 3208,
       "worldY": 3221,
       "plane": 2,
       "spriteId": 1453,
@@ -26043,6 +26054,15 @@
       "worldY": 3240,
       "plane": 0,
       "spriteId": 1479,
+      "membersOnly": false,
+      "source": "object"
+    },
+    {
+      "name": "Icon 1482",
+      "worldX": 3230,
+      "worldY": 3245,
+      "plane": 0,
+      "spriteId": 1482,
       "membersOnly": false,
       "source": "object"
     },
@@ -26129,7 +26149,7 @@
     },
     {
       "name": "Icon 1522",
-      "worldX": 3234,
+      "worldX": 3233,
       "worldY": 3214,
       "plane": 0,
       "spriteId": 1522,
@@ -26147,7 +26167,7 @@
     },
     {
       "name": "Icon 1536",
-      "worldX": 3238,
+      "worldX": 3239,
       "worldY": 3220,
       "plane": 0,
       "spriteId": 1536,
@@ -26155,62 +26175,8 @@
       "source": "object"
     },
     {
-      "name": "Icon 1537",
-      "worldX": 3206,
-      "worldY": 3221,
-      "plane": 2,
-      "spriteId": 1537,
-      "membersOnly": false,
-      "source": "object"
-    },
-    {
-      "name": "Icon 1669",
-      "worldX": 3228,
-      "worldY": 3246,
-      "plane": 0,
-      "spriteId": 1669,
-      "membersOnly": false,
-      "source": "object"
-    },
-    {
-      "name": "Icon 1673",
-      "worldX": 3226,
-      "worldY": 3254,
-      "plane": 0,
-      "spriteId": 1673,
-      "membersOnly": false,
-      "source": "object"
-    },
-    {
-      "name": "Icon 1674",
-      "worldX": 3212,
-      "worldY": 3212,
-      "plane": 1,
-      "spriteId": 1674,
-      "membersOnly": false,
-      "source": "object"
-    },
-    {
-      "name": "Icon 1676",
-      "worldX": 3219,
-      "worldY": 3239,
-      "plane": 0,
-      "spriteId": 1676,
-      "membersOnly": false,
-      "source": "object"
-    },
-    {
-      "name": "Icon 1677",
-      "worldX": 3244,
-      "worldY": 3214,
-      "plane": 0,
-      "spriteId": 1677,
-      "membersOnly": false,
-      "source": "object"
-    },
-    {
       "name": "Icon 1678",
-      "worldX": 3232,
+      "worldX": 3233,
       "worldY": 3223,
       "plane": 0,
       "spriteId": 1678,
@@ -26220,18 +26186,9 @@
     {
       "name": "Icon 1679",
       "worldX": 3229,
-      "worldY": 3227,
+      "worldY": 3228,
       "plane": 0,
       "spriteId": 1679,
-      "membersOnly": false,
-      "source": "object"
-    },
-    {
-      "name": "Icon 1681",
-      "worldX": 3245,
-      "worldY": 3201,
-      "plane": 0,
-      "spriteId": 1681,
       "membersOnly": false,
       "source": "object"
     },
@@ -26282,7 +26239,7 @@
     },
     {
       "name": "Icon 1454",
-      "worldX": 3241,
+      "worldX": 3242,
       "worldY": 3210,
       "plane": 0,
       "spriteId": 1454,
@@ -26302,6 +26259,15 @@
       "name": "Icon 1454",
       "worldX": 3227,
       "worldY": 3242,
+      "plane": 0,
+      "spriteId": 1454,
+      "membersOnly": false,
+      "source": "object"
+    },
+    {
+      "name": "Icon 1454",
+      "worldX": 3218,
+      "worldY": 3240,
       "plane": 0,
       "spriteId": 1454,
       "membersOnly": false,
@@ -26823,7 +26789,7 @@
     {
       "name": "Icon 1486",
       "worldX": 3241,
-      "worldY": 3471,
+      "worldY": 3472,
       "plane": 0,
       "spriteId": 1486,
       "membersOnly": false,
@@ -27013,6 +26979,15 @@
       "name": "Icon 1454",
       "worldX": 3209,
       "worldY": 3495,
+      "plane": 0,
+      "spriteId": 1454,
+      "membersOnly": false,
+      "source": "object"
+    },
+    {
+      "name": "Icon 1454",
+      "worldX": 3239,
+      "worldY": 3471,
       "plane": 0,
       "spriteId": 1454,
       "membersOnly": false,
@@ -28828,11 +28803,47 @@
       "source": "object"
     },
     {
+      "name": "Icon 1511",
+      "worldX": 3325,
+      "worldY": 3297,
+      "plane": 0,
+      "spriteId": 1511,
+      "membersOnly": false,
+      "source": "object"
+    },
+    {
       "name": "Icon 1456",
       "worldX": 3287,
       "worldY": 3365,
       "plane": 0,
       "spriteId": 1456,
+      "membersOnly": false,
+      "source": "object"
+    },
+    {
+      "name": "Icon 1511",
+      "worldX": 3319,
+      "worldY": 3360,
+      "plane": 0,
+      "spriteId": 1511,
+      "membersOnly": false,
+      "source": "object"
+    },
+    {
+      "name": "Icon 1513",
+      "worldX": 3315,
+      "worldY": 3378,
+      "plane": 0,
+      "spriteId": 1513,
+      "membersOnly": false,
+      "source": "object"
+    },
+    {
+      "name": "Icon 1454",
+      "worldX": 3313,
+      "worldY": 3376,
+      "plane": 0,
+      "spriteId": 1454,
       "membersOnly": false,
       "source": "object"
     },
@@ -28968,6 +28979,15 @@
       "worldY": 3450,
       "plane": 0,
       "spriteId": 1534,
+      "membersOnly": false,
+      "source": "object"
+    },
+    {
+      "name": "Icon 1511",
+      "worldX": 3304,
+      "worldY": 3396,
+      "plane": 0,
+      "spriteId": 1511,
       "membersOnly": false,
       "source": "object"
     },
@@ -31191,6 +31211,15 @@
       "worldY": 3515,
       "plane": 0,
       "spriteId": 1460,
+      "membersOnly": false,
+      "source": "object"
+    },
+    {
+      "name": "Icon 1454",
+      "worldX": 3358,
+      "worldY": 3506,
+      "plane": 0,
+      "spriteId": 1454,
       "membersOnly": false,
       "source": "object"
     },
@@ -34795,6 +34824,96 @@
       "source": "object"
     },
     {
+      "name": "Icon 1453",
+      "worldX": 1394,
+      "worldY": 4661,
+      "plane": 0,
+      "spriteId": 1453,
+      "membersOnly": false,
+      "source": "object"
+    },
+    {
+      "name": "Icon 1460",
+      "worldX": 1360,
+      "worldY": 4655,
+      "plane": 0,
+      "spriteId": 1460,
+      "membersOnly": false,
+      "source": "object"
+    },
+    {
+      "name": "Icon 1460",
+      "worldX": 1383,
+      "worldY": 4662,
+      "plane": 0,
+      "spriteId": 1460,
+      "membersOnly": false,
+      "source": "object"
+    },
+    {
+      "name": "Icon 1467",
+      "worldX": 1393,
+      "worldY": 4643,
+      "plane": 0,
+      "spriteId": 1467,
+      "membersOnly": false,
+      "source": "object"
+    },
+    {
+      "name": "Icon 1474",
+      "worldX": 1373,
+      "worldY": 4627,
+      "plane": 0,
+      "spriteId": 1474,
+      "membersOnly": false,
+      "source": "object"
+    },
+    {
+      "name": "Icon 1487",
+      "worldX": 1349,
+      "worldY": 4622,
+      "plane": 0,
+      "spriteId": 1487,
+      "membersOnly": false,
+      "source": "object"
+    },
+    {
+      "name": "Icon 1487",
+      "worldX": 1362,
+      "worldY": 4646,
+      "plane": 0,
+      "spriteId": 1487,
+      "membersOnly": false,
+      "source": "object"
+    },
+    {
+      "name": "Icon 1488",
+      "worldX": 1347,
+      "worldY": 4617,
+      "plane": 0,
+      "spriteId": 1488,
+      "membersOnly": false,
+      "source": "object"
+    },
+    {
+      "name": "Icon 1512",
+      "worldX": 1390,
+      "worldY": 4656,
+      "plane": 0,
+      "spriteId": 1512,
+      "membersOnly": false,
+      "source": "object"
+    },
+    {
+      "name": "Icon 1454",
+      "worldX": 1357,
+      "worldY": 4659,
+      "plane": 0,
+      "spriteId": 1454,
+      "membersOnly": false,
+      "source": "object"
+    },
+    {
       "name": "Icon 1456",
       "worldX": 2386,
       "worldY": 4628,
@@ -38116,15 +38235,6 @@
       "source": "object"
     },
     {
-      "name": "Icon 1672",
-      "worldX": 2524,
-      "worldY": 2918,
-      "plane": 0,
-      "spriteId": 1672,
-      "membersOnly": false,
-      "source": "object"
-    },
-    {
       "name": "Icon 1504",
       "worldX": 1493,
       "worldY": 2985,
@@ -38899,6 +39009,15 @@
       "source": "object"
     },
     {
+      "name": "Icon 1454",
+      "worldX": 1518,
+      "worldY": 3439,
+      "plane": 0,
+      "spriteId": 1454,
+      "membersOnly": false,
+      "source": "object"
+    },
+    {
       "name": "Icon 7285",
       "worldX": 1507,
       "worldY": 3402,
@@ -39084,6 +39203,15 @@
       "worldY": 3463,
       "plane": 0,
       "spriteId": 1497,
+      "membersOnly": false,
+      "source": "object"
+    },
+    {
+      "name": "Icon 1454",
+      "worldX": 3564,
+      "worldY": 3492,
+      "plane": 0,
+      "spriteId": 1454,
       "membersOnly": false,
       "source": "object"
     },
@@ -47431,6 +47559,15 @@
       "source": "object"
     },
     {
+      "name": "Icon 1454",
+      "worldX": 2722,
+      "worldY": 3727,
+      "plane": 0,
+      "spriteId": 1454,
+      "membersOnly": false,
+      "source": "object"
+    },
+    {
       "name": "Icon 1504",
       "worldX": 3758,
       "worldY": 3756,
@@ -47490,15 +47627,6 @@
       "worldY": 3780,
       "plane": 0,
       "spriteId": 1511,
-      "membersOnly": false,
-      "source": "object"
-    },
-    {
-      "name": "Icon 1672",
-      "worldX": 2710,
-      "worldY": 3829,
-      "plane": 1,
-      "spriteId": 1672,
       "membersOnly": false,
       "source": "object"
     },
@@ -48300,6 +48428,15 @@
       "worldY": 10295,
       "plane": 1,
       "spriteId": 1511,
+      "membersOnly": false,
+      "source": "object"
+    },
+    {
+      "name": "Icon 1535",
+      "worldX": 2719,
+      "worldY": 10480,
+      "plane": 0,
+      "spriteId": 1535,
       "membersOnly": false,
       "source": "object"
     },
@@ -49843,6 +49980,15 @@
       "source": "object"
     },
     {
+      "name": "Icon 1454",
+      "worldX": 1752,
+      "worldY": 3549,
+      "plane": 0,
+      "spriteId": 1454,
+      "membersOnly": false,
+      "source": "object"
+    },
+    {
       "name": "Icon 1475",
       "worldX": 2792,
       "worldY": 3540,
@@ -50401,11 +50547,20 @@
       "source": "object"
     },
     {
-      "name": "Icon 4945",
-      "worldX": 2815,
-      "worldY": 4014,
+      "name": "Icon 1534",
+      "worldX": 2802,
+      "worldY": 3996,
       "plane": 0,
-      "spriteId": 4945,
+      "spriteId": 1534,
+      "membersOnly": false,
+      "source": "object"
+    },
+    {
+      "name": "Icon 7285",
+      "worldX": 2755,
+      "worldY": 3969,
+      "plane": 0,
+      "spriteId": 7285,
       "membersOnly": false,
       "source": "object"
     },
@@ -51135,6 +51290,15 @@
       "worldY": 3143,
       "plane": 0,
       "spriteId": 1518,
+      "membersOnly": false,
+      "source": "object"
+    },
+    {
+      "name": "Icon 1511",
+      "worldX": 2857,
+      "worldY": 3146,
+      "plane": 0,
+      "spriteId": 1511,
       "membersOnly": false,
       "source": "object"
     },
@@ -52210,6 +52374,15 @@
       "source": "object"
     },
     {
+      "name": "Icon 4945",
+      "worldX": 2850,
+      "worldY": 4002,
+      "plane": 0,
+      "spriteId": 4945,
+      "membersOnly": false,
+      "source": "object"
+    },
+    {
       "name": "Icon 7285",
       "worldX": 2861,
       "worldY": 3972,
@@ -52359,15 +52532,6 @@
       "worldY": 4910,
       "plane": 0,
       "spriteId": 1512,
-      "membersOnly": false,
-      "source": "object"
-    },
-    {
-      "name": "Icon 1673",
-      "worldX": 3890,
-      "worldY": 4895,
-      "plane": 0,
-      "spriteId": 1673,
       "membersOnly": false,
       "source": "object"
     },
@@ -53155,6 +53319,15 @@
       "source": "object"
     },
     {
+      "name": "Icon 1511",
+      "worldX": 2884,
+      "worldY": 3174,
+      "plane": 0,
+      "spriteId": 1511,
+      "membersOnly": false,
+      "source": "object"
+    },
+    {
       "name": "Icon 1512",
       "worldX": 2901,
       "worldY": 3152,
@@ -53232,6 +53405,15 @@
       "worldY": 3226,
       "plane": 1,
       "spriteId": 7282,
+      "membersOnly": false,
+      "source": "object"
+    },
+    {
+      "name": "Icon 1487",
+      "worldX": 1886,
+      "worldY": 3319,
+      "plane": 1,
+      "spriteId": 1487,
       "membersOnly": false,
       "source": "object"
     },
@@ -55819,15 +56001,6 @@
       "source": "object"
     },
     {
-      "name": "Icon 1520",
-      "worldX": 2963,
-      "worldY": 3211,
-      "plane": 0,
-      "spriteId": 1520,
-      "membersOnly": false,
-      "source": "object"
-    },
-    {
       "name": "Icon 1512",
       "worldX": 2950,
       "worldY": 3215,
@@ -56112,6 +56285,15 @@
       "worldY": 3439,
       "plane": 0,
       "spriteId": 1518,
+      "membersOnly": false,
+      "source": "object"
+    },
+    {
+      "name": "Icon 1511",
+      "worldX": 2987,
+      "worldY": 3404,
+      "plane": 0,
+      "spriteId": 1511,
       "membersOnly": false,
       "source": "object"
     },
@@ -60464,11 +60646,11 @@
     }
   ],
   "stats": {
-    "totalElements": 1273,
-    "elementsWithLabels": 1058,
+    "totalElements": 1275,
+    "elementsWithLabels": 1060,
     "elementsWithIcons": 215,
-    "totalAreas": 1269,
-    "intermapLinkCount": 406,
+    "totalAreas": 1266,
+    "intermapLinkCount": 408,
     "categories": {
       "-1": "Unknown",
       "0": "City/Town",
