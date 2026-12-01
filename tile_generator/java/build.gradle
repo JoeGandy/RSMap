@@ -15,12 +15,15 @@ repositories {
 }
 
 dependencies {
-    // Dynamic patch version: always resolve the latest stable 1.12.x release
-    // at build time (snapshots rejected below). OSRS game updates regularly
-    // add new definition opcodes that old cache library versions cannot parse
-    // (BufferUnderflowException), which broke monthly tile generation from
-    // March-August 2026 while pinned to 1.12.0.
-    implementation 'net.runelite:cache:1.12.+'
+    // Always resolve the latest stable release at build time (snapshots are
+    // rejected below). This must NOT be capped at a minor version: OSRS game
+    // updates add new definition opcodes that older cache library versions
+    // cannot parse (BufferUnderflowException), and support for a new opcode
+    // lands in a NEW MINOR release, never a patch. Capping at '1.12.+' broke
+    // monthly tile generation twice -- March-August 2026, and again on
+    // 2026-12-01 when cache 2778 introduced object opcode 97 (the fix shipped
+    // in 1.13.x, which '1.12.+' could never reach).
+    implementation 'net.runelite:cache:+'
     implementation 'commons-cli:commons-cli:1.5.0'
     implementation 'org.projectlombok:lombok:1.18.30'
     implementation 'ch.qos.logback:logback-classic:1.4.14'
