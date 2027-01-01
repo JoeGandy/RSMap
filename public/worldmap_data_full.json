@@ -26679,6 +26679,15 @@
       "source": "object"
     },
     {
+      "name": "Icon 1520",
+      "worldX": 3209,
+      "worldY": 3435,
+      "plane": 0,
+      "spriteId": 1520,
+      "membersOnly": false,
+      "source": "object"
+    },
+    {
       "name": "Icon 1522",
       "worldX": 3225,
       "worldY": 3415,
